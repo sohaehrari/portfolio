@@ -21,7 +21,6 @@ const projects = [
     category: "Music app",
     description:"A responsive weather dashboard built with Next.js, featuring real-time weather data, location-based forecasts, user authentication, and a clean, interactive interface for a simple and personalized weather experience.",
     technologies: ["Next.js", "JavaScript", "tailwindcss"],
-    image: "",
     github: "https://github.com/sohaehrari/Zova_Music",
     live: "https://awaz-five.vercel.app/
 
