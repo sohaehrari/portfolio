@@ -17,13 +17,15 @@ const projects = [
  
 {
     number: "02",
-    title: "NovaCalc(Calculator platform)",
-    category: "Mathematic platform",
+    title: "Zova-Music(music platform)",
+    category: "Music app",
     description:"A responsive weather dashboard built with Next.js, featuring real-time weather data, location-based forecasts, user authentication, and a clean, interactive interface for a simple and personalized weather experience.",
     technologies: ["Next.js", "JavaScript", "tailwindcss"],
-    image: "/projects/calculation.webp",
-    github: "https://github.com/sohaehrari/novacalc",
-    live: "https://sohaehrari-novacalc.vercel.app/",
+    image: "",
+    github: "https://github.com/sohaehrari/Zova_Music",
+    live: "https://awaz-five.vercel.app/
+
+",
   },
 
 
