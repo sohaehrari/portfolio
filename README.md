@@ -86,13 +86,6 @@ A career and opportunity platform designed to help users discover jobs, internsh
 
 ---
 
-### 02 — Goal Tracker
-
-A productivity application for creating and managing personal goals while tracking progress and achievements.
-
-**Tech:** React.js, JavaScript, Material UI
-
-🔗 [GitHub Repository](https://github.com/sohaehrari/week6)
 
 ---
 
@@ -106,35 +99,10 @@ An interactive country exploration application that allows users to explore coun
 
 ---
 
-### 04 — Movie Watchlist
-
-A movie watchlist manager that helps users organize movies they want to watch through a simple and responsive interface.
-
-**Tech:** React.js, JavaScript, CSS
-
-🔗 [GitHub Repository](https://github.com/sohaehrari/movie-watchlist)
 
 ---
 
-### 05 — Pocket Classroom
 
-A responsive educational web application with reusable React components and interactive user interfaces.
-
-**Tech:** React.js, JavaScript, Bootstrap
-
-🔗 [Live Demo](https://sohaehrari.github.io/pocket-classroom/)
-
----
-
-### 06 — Product
-
-A frontend project focused on presenting products through a modern and responsive user interface.
-
-**Tech:** React.js, JavaScript, CSS
-
-🔗 [GitHub Repository](https://github.com/sohaehrari/product)
-
----
 
 ## ✨ What I Focus On
 
