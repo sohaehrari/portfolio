@@ -19,7 +19,7 @@ const projects = [
     number: "02",
     title: "Zova-Music(music platform)",
     category: "Music app",
-    image:"Screenshot 2026-12-29 102759.png",
+    image:"/projects/Screenshot 2026-12-29 102759.png",
     description:"A responsive weather dashboard built with Next.js, featuring real-time weather data, location-based forecasts, user authentication, and a clean, interactive interface for a simple and personalized weather experience.",
     technologies: ["Next.js", "JavaScript", "tailwindcss"],
     github: "https://github.com/sohaehrari/Zova_Music",
